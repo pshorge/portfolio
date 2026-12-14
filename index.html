@@ -3,426 +3,232 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <meta
-    name="description"
-    content="Paweł Hanejko — Software Developer. Mobile, web, Rust, Tauri, Unity oraz rozwiązania interaktywne."
-  >
-
+  <meta name="description" content="Paweł Hanejko tworzy aplikacje desktopowe, mobilne i webowe, gry i instalacje interaktywne. Rust, Tauri, React, TypeScript i Unity.">
   <title>Paweł Hanejko — Software Developer</title>
-
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/site.js"></script>
 </head>
-
 <body>
-
-<header class="site-header">
-  <div class="container nav">
-
-    <a class="brand" href="./">
-      Paweł Hanejko
-    </a>
-
-    <nav class="nav-links">
-      <a class="optional" href="#work">Realizacje</a>
-      <a href="projects.html">Wszystkie projekty</a>
-
-      <a
-        href="assets/Pawel_Hanejko_CV.pdf"
-        target="_blank"
-        rel="noopener"
-      >
-        CV ↗
-      </a>
-    </nav>
-
-  </div>
-</header>
-
-
-<main>
-
-  <section class="hero">
-    <div class="container">
-
-      <div class="eyebrow">
-        Software Developer · Mobile · Web · Interactive
-      </div>
-
-      <h1>
-        Tworzę kompletne produkty cyfrowe.
-      </h1>
-
-      <p class="lead">
-        Aplikacje mobilne i webowe, systemy administracyjne,
-        rozwiązania muzealne, gry oraz dedykowane oprogramowanie
-        wykorzystywane w środowisku produkcyjnym.
-      </p>
-
-      <div class="actions">
-
-        <a class="button primary" href="#work">
-          Zobacz realizacje
-        </a>
-
-        <a class="button secondary" href="projects.html">
-          Wszystkie projekty
-        </a>
-
-        <a
-          class="button secondary"
-          href="assets/Pawel_Hanejko_CV.pdf"
-          target="_blank"
-          rel="noopener"
-        >
-          CV
-        </a>
-
-      </div>
-
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./" aria-current="page">Paweł Hanejko</a>
+      <nav class="nav-links" aria-label="Główna nawigacja">
+        <a class="optional" href="#work">Realizacje</a>
+        <a href="projects.html">Wszystkie projekty</a>
+        <a href="assets/Pawel_Hanejko_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-  </section>
-
-
-  <section class="section" id="work">
-
-    <div class="container">
-
-      <div class="section-heading">
-
-        <div>
-          <div class="eyebrow">Selected work</div>
-          <h2>Wybrane realizacje</h2>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Software Developer</p>
+        <h1>Tworzę kompletne produkty cyfrowe.</h1>
+        <p class="lead">Projektuję i rozwijam oprogramowanie na desktop, urządzenia mobilne i web. Pracuję z Rust, Tauri, React i TypeScript, a w Unity tworzę gry i instalacje interaktywne.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Zobacz realizacje <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/pshorge">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="assets/Pawel_Hanejko_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
         </div>
-
-        <p class="section-copy">
-          Kilka projektów pokazujących różne obszary mojego
-          doświadczenia: aplikacje mobilne i webowe, płatności,
-          rozwiązania cross-platform, instalacje muzealne i gry.
-        </p>
-
       </div>
-
-
-      <!-- WPA -->
-
-      <article class="case">
-
-        <div class="case-grid">
-
+    </section>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="work-title">Wybrane realizacje</h2>
+          <a class="text-link" href="projects.html">Wszystkie projekty <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="case case-grid astro-case" aria-labelledby="astrophotography-title">
           <div class="case-meta">
-
-            <div class="eyebrow">
-              Event · Web · Mobile
-            </div>
-
-            <h3>
-              WPA Event Platform
-            </h3>
-
-            <p>
-              Platforma web/iOS/Android przygotowana dla wydarzenia
-              i gali. Obejmowała sprzedaż biletów, Stripe, wybór
-              miejsc, zarządzanie pulami, panel administracyjny,
-              wiadomości, powiadomienia, statystyki oraz skanowanie
-              biletów.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Web</span>
-              <span class="tag">iOS</span>
-              <span class="tag">Android</span>
-              <span class="tag">Stripe</span>
-              <span class="tag">Ticketing</span>
-              <span class="tag">Admin Panel</span>
-            </div>
-
+            <p class="eyebrow">Kiosk edukacyjny</p>
+            <h3 id="astrophotography-title">Digital Astrophotography</h3>
+            <p class="case-summary">Kiosk do nauki astrofotografii. Użytkownik wybiera zorzę polarną, Drogę Mleczną lub Księżyc, dobiera parametry aparatu i porównuje ujęcie ze zdjęciem referencyjnym.</p>
+            <p class="case-detail">Model aparatu i ocena dopasowania działają lokalnie. Pionowy interfejs obsługuje PL/EN i tryb powiększonego tekstu.</p>
+            <ul class="tags" aria-label="Technologie"><li class="tag">Rust</li><li class="tag">Tauri</li><li class="tag">React</li><li class="tag">TypeScript</li><li class="tag">Zustand</li></ul>
+            <a class="gallery-link" href="assets/astrophotography/ast-003-full.webp" data-project="astrophotography" data-image="0" aria-label="Otwórz galerię projektu Digital Astrophotography">Galeria <span>4 zrzuty</span><b aria-hidden="true">↗</b></a>
           </div>
+          <div class="astro-stage">
+            <figure>
+              <a class="shot" href="assets/astrophotography/ast-002-full.webp" data-project="astrophotography" data-image="1">
+                <img src="assets/astrophotography/ast-002-640.webp" srcset="assets/astrophotography/ast-002-640.webp 360w, assets/astrophotography/ast-002-1280.webp 720w, assets/astrophotography/ast-002-full.webp 1080w" sizes="(max-width: 700px) 28vw, (max-width: 1250px) 17vw, 210px" width="1080" height="1920" alt="Ekran wyboru tematu w kiosku Digital Astrophotography z kartami Księżyc, Zorza polarna i Droga Mleczna." loading="lazy" decoding="async">
+              </a>
 
+            </figure>
+            <figure>
+              <a class="shot" href="assets/astrophotography/ast-003-full.webp" data-project="astrophotography" data-image="0">
+                <img src="assets/astrophotography/ast-003-640.webp" srcset="assets/astrophotography/ast-003-640.webp 360w, assets/astrophotography/ast-003-1280.webp 720w, assets/astrophotography/ast-003-full.webp 1080w" sizes="(max-width: 700px) 28vw, (max-width: 1250px) 17vw, 210px" width="1080" height="1920" alt="Interfejs konfiguracji aparatu z podglądem zorzy, suwakami przysłony, czasu i ISO oraz przyciskiem samowyzwalacza." fetchpriority="high" decoding="async">
+              </a>
 
+            </figure>
+            <figure>
+              <a class="shot" href="assets/astrophotography/ast-005-full.webp" data-project="astrophotography" data-image="2">
+                <img src="assets/astrophotography/ast-005-640.webp" srcset="assets/astrophotography/ast-005-640.webp 360w, assets/astrophotography/ast-005-1280.webp 720w, assets/astrophotography/ast-005-full.webp 1080w" sizes="(max-width: 700px) 28vw, (max-width: 1250px) 17vw, 210px" width="1080" height="1920" alt="Ekran ustawień aparatu z podglądem Drogi Mlecznej i parametrami ekspozycji." loading="lazy" decoding="async">
+              </a>
+
+            </figure>
+          </div>
+        </article>
+        <article class="case" aria-labelledby="hala-targowa-title">
+          <div class="case-meta">
+            <p class="eyebrow">Instalacja dotykowa 4K</p>
+            <h3 id="hala-targowa-title">Hala Targowa w Gdańsku</h3>
+            <p class="case-summary">Ogólnodostępna instalacja o historii gdańskiej Hali Targowej. Siedem postaci prowadzi zwiedzających przez kolejne epoki za pomocą filmów, ekranów wiedzy i mini-gier.</p>
+            <p class="case-detail">W Unity zaimplementowałem nawigację, mini-gry, punktację i obsługę napisów. Aplikacja działa w trybach powiększonego tekstu i wysokiego kontrastu.</p>
+            <ul class="tags" aria-label="Technologie"><li class="tag">Unity</li><li class="tag">C#</li><li class="tag">UI Toolkit</li><li class="tag">Windows</li></ul>
+            <a class="gallery-link" href="assets/hala-targowa/his-001-full.webp" data-project="hala-targowa" data-image="0" aria-label="Otwórz galerię projektu Hala Targowa w Gdańsku">Galeria <span>13 zrzutów</span><b aria-hidden="true">↗</b></a>
+          </div>
+          <div class="hala-stage">
+            <figure>
+              <a class="shot" href="assets/hala-targowa/his-001-full.webp" data-project="hala-targowa" data-image="0">
+                <img src="assets/hala-targowa/his-001-640.webp" srcset="assets/hala-targowa/his-001-640.webp 640w, assets/hala-targowa/his-001-1280.webp 1280w, assets/hala-targowa/his-001-full.webp 1761w" sizes="(max-width: 700px) 90vw, (max-width: 1250px) 57vw, 720px" width="1761" height="985" alt="Ekran startowy instalacji z logo Hala Targowa i ilustracją budynku hali na pomarańczowo-niebieskim tle." loading="lazy" decoding="async">
+              </a>
+
+            </figure>
+            <div class="hala-details">
+              <figure>
+              <a class="shot" href="assets/hala-targowa/his-005-full.webp" data-project="hala-targowa" data-image="1">
+                <img src="assets/hala-targowa/his-005-640.webp" srcset="assets/hala-targowa/his-005-640.webp 640w, assets/hala-targowa/his-005-1280.webp 1280w, assets/hala-targowa/his-005-full.webp 1761w" sizes="(max-width: 700px) 44vw, (max-width: 1250px) 17vw, 190px" width="1761" height="985" alt="Ekran wyboru postaci z Bratem Mikołajem na pomarańczowym tle i paskiem siedmiu bohaterów." loading="lazy" decoding="async">
+              </a>
+
+            </figure>
+              <figure>
+              <a class="shot" href="assets/hala-targowa/his-004-full.webp" data-project="hala-targowa" data-image="2">
+                <img src="assets/hala-targowa/his-004-640.webp" srcset="assets/hala-targowa/his-004-640.webp 640w, assets/hala-targowa/his-004-1280.webp 1280w, assets/hala-targowa/his-004-full.webp 1761w" sizes="(max-width: 700px) 44vw, (max-width: 1250px) 17vw, 190px" width="1761" height="985" alt="Ekran wiedzy z artykułem o dominikanach, historyczną ilustracją i zakładkami rozdziałów." loading="lazy" decoding="async">
+              </a>
+
+            </figure>
+              <figure>
+              <a class="shot" href="assets/hala-targowa/his-007-full.webp" data-project="hala-targowa" data-image="3">
+                <img src="assets/hala-targowa/his-007-640.webp" srcset="assets/hala-targowa/his-007-640.webp 640w, assets/hala-targowa/his-007-1280.webp 1280w, assets/hala-targowa/his-007-full.webp 1761w" sizes="(max-width: 700px) 44vw, (max-width: 1250px) 17vw, 190px" width="1761" height="985" alt="Mini-gra wyszukiwania przedmiotów na straganie z listą egzotycznych towarów i licznikami." loading="lazy" decoding="async">
+              </a>
+
+            </figure>
+              <figure>
+              <a class="shot" href="assets/hala-targowa/his-009-full.webp" data-project="hala-targowa" data-image="4">
+                <img src="assets/hala-targowa/his-009-640.webp" srcset="assets/hala-targowa/his-009-640.webp 640w, assets/hala-targowa/his-009-1280.webp 1280w, assets/hala-targowa/his-009-full.webp 1761w" sizes="(max-width: 700px) 44vw, (max-width: 1250px) 17vw, 190px" width="1761" height="985" alt="Klatka z filmu: postać projektanta na tle szkieletu dachu hali, z logo Hala Targowa." loading="lazy" decoding="async">
+              </a>
+
+            </figure>
+            </div>
+          </div>
+        </article>
+        <article class="case" aria-labelledby="historical-map-title">
+          <div class="case-meta">
+            <p class="eyebrow">Aplikacja dwuekranowa 4K</p>
+            <h3 id="historical-map-title">Interactive Historical Map</h3>
+            <p class="case-summary">Mapa historyczna ze zsynchronizowanymi ekranami 4K. Na stanowisku dotykowym użytkownik filtruje zbiór 316 kart. Projekcja pokazuje na bieżąco wybrany obiekt na mapie i kontekst epoki.</p>
+            <p class="case-detail">Wspólna sesja w Rust synchronizuje stanowisko i projekcję. Oba ekrany działają offline na jednym komputerze z Windows.</p>
+            <ul class="tags" aria-label="Technologie"><li class="tag">Rust</li><li class="tag">Tauri</li><li class="tag">React</li><li class="tag">TypeScript</li><li class="tag">Windows</li></ul>
+            <a class="gallery-link" href="assets/historical-map/map-003-full.webp" data-project="historical-map" data-image="0" aria-label="Otwórz galerię projektu Interactive Historical Map">Galeria <span>3 zrzuty</span><b aria-hidden="true">↗</b></a>
+          </div>
+          <div class="map-stage">
+            <figure>
+              <a class="shot" href="assets/historical-map/map-003-full.webp" data-project="historical-map" data-image="0">
+                <img src="assets/historical-map/map-003-640.webp" srcset="assets/historical-map/map-003-640.webp 640w, assets/historical-map/map-003-1280.webp 1280w, assets/historical-map/map-003-full.webp 2560w" sizes="(max-width: 700px) 90vw, (max-width: 1250px) 45vw, 560px" width="2560" height="1440" alt="Dotykowy stand z panelem wyszukiwania, filtrami i listą wyników na ciemnym tle." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Stanowisko dotykowe · wyszukiwanie</figcaption>
+            </figure>
+            <figure>
+              <a class="shot" href="assets/historical-map/map-004-full.webp" data-project="historical-map" data-image="1">
+                <img src="assets/historical-map/map-004-640.webp" srcset="assets/historical-map/map-004-640.webp 640w, assets/historical-map/map-004-1280.webp 1280w, assets/historical-map/map-004-full.webp 2560w" sizes="(max-width: 700px) 90vw, (max-width: 1250px) 45vw, 560px" width="2560" height="1440" alt="Projekcja mapy Europy z zaznaczonym punktem wyszukiwania i podpisem wybranego obiektu." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Projekcja · wynik wyszukiwania</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="case case-grid" aria-labelledby="wpa-title">
+          <div class="case-meta">
+            <p class="eyebrow">Platforma biletowa</p>
+            <h3 id="wpa-title">WPA Event Platform</h3>
+            <p class="case-summary">Platforma webowa i mobilna do obsługi wydarzeń i sprzedaży biletów. Obejmuje wybór miejsc, płatności Stripe, zarządzanie pulami, powiadomienia, statystyki i skanowanie biletów.</p>
+            <p class="case-detail">Aplikację uczestnika uzupełnia panel administracyjny do obsługi sprzedaży i zarządzania wydarzeniem.</p>
+            <ul class="tags" aria-label="Technologie"><li class="tag">Android</li><li class="tag">iOS</li><li class="tag">Web</li><li class="tag">Stripe</li></ul>
+            <a class="gallery-link" href="assets/wpa/wpa-01-overview.jpeg" data-project="wpa" data-image="0" aria-label="Otwórz galerię projektu WPA Event Platform">Galeria <span>3 zrzuty</span><b aria-hidden="true">↗</b></a>
+          </div>
           <div class="wpa-stage">
-
-            <figure class="wpa-phone">
-              <img
-                src="assets/wpa/wpa-01-overview.jpeg"
-                alt="WPA Event Platform"
-              >
+            <figure>
+              <a class="shot" href="assets/wpa/wpa-01-overview.jpeg" data-project="wpa" data-image="0">
+                <img src="assets/wpa/wpa-01-overview.jpeg" width="921" height="2048" alt="Ekran wydarzenia w aplikacji mobilnej WPA" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Aplikacja uczestnika</figcaption>
             </figure>
-
-            <div class="wpa-admin-stack">
-
-              <figure class="wpa-admin-card">
-                <img
-                  src="assets/wpa/wpa-02-ticket-zones.jpeg"
-                  alt="Zarządzanie pulami biletów"
-                  loading="lazy"
-                >
-              </figure>
-
-              <figure class="wpa-admin-card">
-                <img
-                  src="assets/wpa/wpa-03-orders-payments.jpeg"
-                  alt="Zamówienia i płatności"
-                  loading="lazy"
-                >
-              </figure>
-
-            </div>
-
+            <figure>
+              <a class="shot" href="assets/wpa/wpa-02-ticket-zones.jpeg" data-project="wpa" data-image="1">
+                <img src="assets/wpa/wpa-02-ticket-zones.jpeg" width="921" height="2048" alt="Panel zarządzania pulami biletów" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Pule biletów</figcaption>
+            </figure>
+            <figure>
+              <a class="shot" href="assets/wpa/wpa-03-orders-payments.jpeg" data-project="wpa" data-image="2">
+                <img src="assets/wpa/wpa-03-orders-payments.jpeg" width="921" height="2048" alt="Panel zamówień i płatności" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Płatności</figcaption>
+            </figure>
           </div>
-
-        </div>
-
-      </article>
-
-
-      <!-- RUST / TAURI MUSEUM -->
-
-      <article class="case wide-case">
-
-        <figure class="wide-image">
-          <img
-            src="assets/museum/rust-tauri-fire-installation.jpg"
-            alt="Instalacja muzealna Rust i Tauri"
-            loading="lazy"
-          >
-        </figure>
-
-        <div class="wide-body">
-
-          <div>
-
-            <div class="eyebrow">
-              Museum · Interactive
-            </div>
-
-            <h3>
-              Instalacja muzealna
-            </h3>
-
-          </div>
-
-          <div>
-
-            <div class="work-role">
-              Senior Software Engineer
-            </div>
-
-            <p class="section-copy">
-              Dedykowane oprogramowanie dla instalacji muzealnej
-              stworzone w Rust i Tauri.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Rust</span>
-              <span class="tag">Tauri</span>
-              <span class="tag">Desktop</span>
-              <span class="tag">Interactive</span>
-            </div>
-
-          </div>
-
-        </div>
-
-      </article>
-
-
-      <!-- LEAFMATE -->
-
-      <article class="case">
-
-        <div class="case-grid">
-
+        </article>
+        <article class="case" aria-labelledby="nintendo-switch-title">
           <div class="case-meta">
-
-            <div class="eyebrow">
-              Mobile · Product
-            </div>
-
-            <h3>
-              Leafmate
-            </h3>
-
-            <p>
-              Aplikacja mobilna do zarządzania roślinami,
-              przygotowana z naciskiem na prosty i nowoczesny
-              interfejs użytkownika.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Mobile</span>
-              <span class="tag">Cross-platform</span>
-              <span class="tag">Product UI</span>
-            </div>
-
+            <p class="eyebrow">Gra konsolowa</p>
+            <h3 id="nintendo-switch-title">Ninja — Nintendo Switch Game</h3>
+            <p class="case-summary">Produkcja gry na Nintendo Switch w Unity.</p>
+            <p class="case-detail">Lead Game Developer</p>
+            <ul class="tags" aria-label="Technologie"><li class="tag">Unity</li><li class="tag">Nintendo Switch</li></ul>
+            <a class="gallery-link" href="assets/games/ninja-gameplay.webp" data-project="nintendo-switch" data-image="0" aria-label="Otwórz galerię projektu Ninja — Nintendo Switch Game">Galeria <span>3 zrzuty</span><b aria-hidden="true">↗</b></a>
           </div>
-
-          <div class="mobile-showcase">
-
-            <figure class="mobile-frame">
-              <img
-                src="assets/leafmate/leafmate-01.jpeg"
-                alt="Leafmate — szczegóły rośliny"
-                loading="lazy"
-              >
+          <div class="ninja-stage">
+            <figure>
+              <a class="shot" href="assets/games/ninja-gameplay.webp" data-project="nintendo-switch" data-image="0">
+                <img src="assets/games/ninja-gameplay-640.webp" srcset="assets/games/ninja-gameplay-640.webp 640w, assets/games/ninja-gameplay.webp 1920w" sizes="(max-width: 700px) 90vw, (max-width: 1250px) 52vw, 630px" width="1920" height="1080" alt="Postać ninja na platformie w deszczowej scenerii z widocznym interfejsem gry." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Rozgrywka</figcaption>
             </figure>
-
-            <figure class="mobile-frame">
-              <img
-                src="assets/leafmate/leafmate-02.jpeg"
-                alt="Leafmate — kolekcja roślin"
-                loading="lazy"
-              >
+            <figure>
+              <a class="shot" href="assets/games/ninja-weapon-selection.webp" data-project="nintendo-switch" data-image="1">
+                <img src="assets/games/ninja-weapon-selection-640.webp" srcset="assets/games/ninja-weapon-selection-640.webp 640w, assets/games/ninja-weapon-selection.webp 1920w" sizes="(max-width: 700px) 90vw, (max-width: 1250px) 39vw, 500px" width="1920" height="1080" alt="Menu wyboru broni z trzema opcjami na tle sceny rozgrywki." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Wybór broni</figcaption>
             </figure>
-
+            <figure>
+              <a class="shot" href="assets/games/ninja-skill-tree.webp" data-project="nintendo-switch" data-image="2">
+                <img src="assets/games/ninja-skill-tree-640.webp" srcset="assets/games/ninja-skill-tree-640.webp 640w, assets/games/ninja-skill-tree.webp 1182w" sizes="(max-width: 700px) 90vw, (max-width: 1250px) 90vw, 1140px" width="1182" height="692" alt="Drzewo umiejętności z panelem szczegółów wybranego Jutsu." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Skill Tree</figcaption>
+            </figure>
           </div>
-
+        </article>
+        <div class="actions">
+          <a class="button secondary" href="projects.html">Zobacz katalog projektów <span aria-hidden="true">→</span></a>
         </div>
-
-      </article>
-
-
-      <!-- GAME + UNITY MUSEUM -->
-
-      <div
-        class="featured-grid"
-        style="margin-top: 28px"
-      >
-
-        <article class="work-card">
-
-          <figure class="work-card-image">
-            <img
-              src="assets/games/unity-nintendo-switch.png"
-              alt="Gra Unity na Nintendo Switch"
-              loading="lazy"
-            >
-          </figure>
-
-          <div class="work-card-body">
-
-            <div class="eyebrow">
-              Game
-            </div>
-
-            <h3>
-              Nintendo Switch
-            </h3>
-
-            <div class="work-role">
-              Lead Game Developer
-            </div>
-
-            <p>
-              Projekt gry przygotowywanej w Unity na Nintendo Switch.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Unity</span>
-              <span class="tag">Nintendo Switch</span>
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <article class="work-card">
-
-          <figure class="work-card-image">
-            <img
-              src="assets/museum/unity-windows-installation.jpg"
-              alt="Instalacja muzealna Unity Windows"
-              loading="lazy"
-            >
-          </figure>
-
-          <div class="work-card-body">
-
-            <div class="eyebrow">
-              Museum · Interactive
-            </div>
-
-            <h3>
-              Instalacja Unity
-            </h3>
-
-            <div class="work-role">
-              Senior Game Developer
-            </div>
-
-            <p>
-              Interaktywna instalacja muzealna działająca
-              na platformie Windows.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Unity</span>
-              <span class="tag">Windows</span>
-            </div>
-
-          </div>
-
-        </article>
-
       </div>
-
-
-      <div
-        class="actions"
-        style="justify-content:center; margin-top:46px"
-      >
-        <a class="button secondary" href="projects.html">
-          Zobacz wszystkie realizacje →
-        </a>
-      </div>
-
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Paweł Hanejko · Software Developer</span>
+      <a href="https://github.com/pshorge">GitHub <span aria-hidden="true">↗</span></a>
     </div>
-
-  </section>
-
-
-  <section class="cta">
-
-    <div class="container">
-
-      <div class="eyebrow">
-        Współpraca
+  </footer>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="gallery-title">
+    <div class="lightbox-panel">
+      <header class="lightbox-header">
+        <h2 id="gallery-title"></h2>
+        <button type="button" class="control" id="gallery-close" autofocus>Zamknij</button>
+      </header>
+      <div class="lightbox-view" id="gallery-view">
+        <img id="gallery-image" alt="">
       </div>
-
-      <h2>
-        Dostępny do współpracy przy nowych produktach i MVP.
-      </h2>
-
-      <div class="actions">
-
-        <a
-          class="button primary"
-          href="assets/Pawel_Hanejko_CV.pdf"
-          target="_blank"
-          rel="noopener"
-        >
-          Zobacz CV
-        </a>
-
-        <a class="button secondary" href="projects.html">
-          Wszystkie projekty
-        </a>
-
+      <div class="lightbox-caption" aria-live="polite">
+        <span id="gallery-count"></span><span id="gallery-caption"></span>
       </div>
-
+      <div class="lightbox-controls">
+        <button type="button" class="control" id="gallery-prev" aria-label="Poprzedni zrzut">←</button>
+        <button type="button" class="control" id="gallery-next" aria-label="Następny zrzut">→</button>
+        <button type="button" class="control zoom" id="gallery-zoom" aria-pressed="false">Powiększ</button>
+      </div>
     </div>
-
-  </section>
-
-</main>
-
-
-<footer class="footer">
-  <div class="container">
-    Paweł Hanejko · Software Developer
-  </div>
-</footer>
-
+  </dialog>
 </body>
 </html>

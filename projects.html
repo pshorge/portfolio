@@ -3,233 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <meta
-    name="description"
-    content="Wybrane projekty i realizacje Pawła Hanejko."
-  >
-
-  <title>Realizacje — Paweł Hanejko</title>
-
+  <meta name="description" content="Portfolio Pawła Hanejki. Katalog aplikacji, instalacji i gier z filtrowaniem według kategorii i technologii.">
+  <title>Wszystkie projekty — Paweł Hanejko</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/site.js"></script>
 </head>
-
 <body>
-
-<header class="site-header">
-  <div class="container nav">
-
-    <a class="brand" href="./">
-      Paweł Hanejko
-    </a>
-
-    <nav class="nav-links">
-      <a href="./">Strona główna</a>
-
-      <a
-        href="assets/Pawel_Hanejko_CV.pdf"
-        target="_blank"
-        rel="noopener"
-      >
-        CV ↗
-      </a>
-    </nav>
-
-  </div>
-</header>
-
-
-<main>
-
-  <section class="projects-hero">
-
-    <div class="container">
-
-      <div class="eyebrow">
-        Portfolio
-      </div>
-
-      <h1>
-        Realizacje
-      </h1>
-
-      <p class="lead">
-        Projekty mobilne, webowe i desktopowe, gry,
-        rozwiązania muzealne oraz systemy interaktywne.
-      </p>
-
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./">Paweł Hanejko</a>
+      <nav class="nav-links" aria-label="Główna nawigacja">
+        <a class="optional" href="./#work">Realizacje</a>
+        <a href="projects.html" aria-current="page">Wszystkie projekty</a>
+        <a href="assets/Pawel_Hanejko_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-
-  </section>
-
-
-  <section class="section">
-
-    <div class="container">
-
-      <div class="filters">
-
-        <div class="filter-group">
-
-          <div class="filter-label">
-            Kategoria
-          </div>
-
-          <button
-            class="filter-button active"
-            data-filter="category"
-            data-value="All"
-          >
-            Wszystkie
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="category"
-            data-value="Mobile"
-          >
-            Mobile
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="category"
-            data-value="Web"
-          >
-            Web
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="category"
-            data-value="Desktop"
-          >
-            Desktop
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="category"
-            data-value="Museums & Interactive"
-          >
-            Muzea / Interactive
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="category"
-            data-value="Games"
-          >
-            Gry
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="category"
-            data-value="Events"
-          >
-            Eventy
-          </button>
-
-        </div>
-
-
-        <div class="filter-group">
-
-          <div class="filter-label">
-            Technologia
-          </div>
-
-          <button
-            class="filter-button active"
-            data-filter="technology"
-            data-value="All"
-          >
-            Wszystkie
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="Rust"
-          >
-            Rust
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="Tauri"
-          >
-            Tauri
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="Unity"
-          >
-            Unity
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="Kotlin"
-          >
-            Kotlin
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="Android"
-          >
-            Android
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="iOS"
-          >
-            iOS
-          </button>
-
-          <button
-            class="filter-button"
-            data-filter="technology"
-            data-value="Stripe"
-          >
-            Stripe
-          </button>
-
-        </div>
-
+  </header>
+  <main id="main">
+    <section class="projects-hero">
+      <div class="container">
+        <h1>Wszystkie projekty</h1>
+        <p class="lead">Aplikacje desktopowe, mobilne i webowe, instalacje interaktywne oraz gry.</p>
       </div>
-
-
-      <div
-        class="projects-grid"
-        id="projects-grid"
-      ></div>
-
+    </section>
+    <section class="section catalog" aria-label="Katalog projektów">
+      <div class="container">
+        <div class="filters" id="filters" hidden>
+          <label>Kategoria
+            <select id="category">
+              <option value="">Wszystkie kategorie</option>
+            </select>
+          </label>
+          <label>Technologia
+            <select id="technology">
+              <option value="">Wszystkie technologie</option>
+            </select>
+          </label>
+          <button type="button" class="control" id="reset-filters">Wyczyść filtry</button>
+        </div>
+        <p class="results" role="status" id="results"></p>
+        <div class="projects-grid" id="projects-grid"></div>
+        <noscript><p>Włącz JavaScript, aby korzystać z katalogu i filtrów. <a href="./#work">Wybrane realizacje</a> są dostępne na stronie głównej.</p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Paweł Hanejko · Software Developer</span>
+      <a href="https://github.com/pshorge">GitHub <span aria-hidden="true">↗</span></a>
     </div>
-
-  </section>
-
-</main>
-
-
-<footer class="footer">
-  <div class="container">
-    Paweł Hanejko · Software Developer
-  </div>
-</footer>
-
-
-<script src="js/projects.js"></script>
-<script src="js/site.js"></script>
-
+  </footer>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="gallery-title">
+    <div class="lightbox-panel">
+      <header class="lightbox-header">
+        <h2 id="gallery-title"></h2>
+        <button type="button" class="control" id="gallery-close" autofocus>Zamknij</button>
+      </header>
+      <div class="lightbox-view" id="gallery-view">
+        <img id="gallery-image" alt="">
+      </div>
+      <div class="lightbox-caption" aria-live="polite">
+        <span id="gallery-count"></span><span id="gallery-caption"></span>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="control" id="gallery-prev" aria-label="Poprzedni zrzut">←</button>
+        <button type="button" class="control" id="gallery-next" aria-label="Następny zrzut">→</button>
+        <button type="button" class="control zoom" id="gallery-zoom" aria-pressed="false">Powiększ</button>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
